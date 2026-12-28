@@ -2,17 +2,7 @@
 AI for Electronics Engineers-Python Library Warm-up
 This repository contains my Python library warm-up activities for the 1MEC102 course. The purpose of this work is to develop practical knowledge of Python libraries used in Artificial Intelligence, data analysis, image processing and machine learning.
 Technologies and Libraries Used
-*Python
-*NumPy
-*Pandas
-*Matplotlib
-*Seaborn
-*OpenCV
-*Scikit-learn
-*TensorFlow
-*PyTorch
-*Google Colab
-*GitHub
+Python, NumPy, Pandas, Matplotlib, Seaborn, OpenCV, Scikit-learn, TensorFlow, PyTorch, Google Colab, GitHub
 
 Weekly Progress
 
