@@ -7,19 +7,10 @@ Python, NumPy, Pandas, Matplotlib, Seaborn, OpenCV, Scikit-learn, TensorFlow, Py
 Weekly Progress
 
 Week 1 – Python and Data Analysis
-*Practiced Python fundamentals.
-*Explored NumPy arrays and operations.
-*Worked with Pandas DataFrames.
-*Performed basic data analysis and visualization.
+Practiced Python fundamentals. Explored NumPy arrays and operations. Worked with Pandas DataFrames. Performed basic data analysis and visualization.
 
 Week 2 – Image Processing Libraries
-*Explored image processing using OpenCV.
-*Loaded, resized and cropped images.
-*Applied histogram equalization and CLAHE.
-*Implemented Otsu thresholding.
-*Compared Gaussian and Median filtering.
-*Calculated PSNR and SSIM.
-*Explored DICOM medical image files.
+Explored image processing using OpenCV. Loaded, resized and cropped images. Applied histogram equalization and CLAHE. Implemented Otsu thresholding. Compared Gaussian and Median filtering. Calculated PSNR and SSIM. Explored DICOM medical image files.
 
 Week 3 – Machine Learning and Deep Learning
 Progress and activities will be updated here.
@@ -32,11 +23,7 @@ Repository Structure
 *plot3_heatmap.png – Heatmap visualization.
 
 Learning Objectives
-*Understand Python libraries used in AI applications.
-*Perform numerical and data operations.
-*Explore digital image processing techniques.
-*Understand basic machine learning workflows.
-*Develop practical skills through Google Colab and Jupyter Notebooks.
+Understand Python libraries used in AI applications. Perform numerical and data operations. Explore digital image processing techniques. Understand basic machine learning workflows. Develop practical skills through Google Colab and Jupyter Notebooks.
 
 Author
 Swapna K
